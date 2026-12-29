@@ -1,5 +1,17 @@
 # MacXTServices
 
+## License and attribution
+
+**MacXT is based on Previous NeXT Emulator.** This package is part of the
+MacXT project and is distributed under **GPL-2.0-or-later**; see [LICENSE](LICENSE).
+Previous is by Andreas Grabher, Simon Schubiger, Gilles Fétis and its contributors.
+See [Previous](https://previous.nextcommunity.net/) and its
+[source](https://sourceforge.net/projects/previous/).
+
+The separate M68K package retains its existing MIT license and is not relicensed.
+Existing third-party copyright and license notices remain applicable.
+No NeXT ROM or operating-system license is granted by this project.
+
 Standalone Swift package containing MacXT's `UserModeNetwork` library, for macOS 14
 or later and Swift tools 6.0.
 
@@ -26,7 +38,7 @@ At export, the module matched the updated embedded MacXTServices sources byte-fo
 `EXPORT.json` records their hashes and the MacXT source commit. The dependency
 removal changed two source files and added an internal frame queue and regression
 test; the queue's original provenance is retained in `PROVENANCE.json`.
-The root `LICENSE` is an identical copy of the module's MIT license text; this
+The root `LICENSE` is an identical copy of the module's GPL-2.0-or-later license text; this
 does not constitute a new provenance or rights determination.
 
 **This is not certified clean-room or Previous-free.** Read
